@@ -45,7 +45,7 @@ img {
 .header-nav {
     display: flex;
     align-items: center;
-    gap: 76px;
+   
 }
 
 .header-nav-list {
@@ -68,6 +68,8 @@ img {
         text-transform: uppercase;
         color: #4d5ae5;
         padding: 24px 0;
+        margin-right: 76px;
+
         
 }
 
@@ -146,6 +148,9 @@ img {
     margin: 0 auto;
     padding: 16px 32px;
     border-radius: 4px;
+    min-width: 169px;
+    height: 56px;
+    border: none;
     box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
 }
 
@@ -226,6 +231,10 @@ position: absolute;
     justify-content: space-between;
 }
 
+.our-team-text-wrapper {
+    padding: 32px 0;
+}
+
 .our-team-name {
     font-weight: 500;
         font-size: 20px;
@@ -249,7 +258,7 @@ position: absolute;
     background: #fff;
     box-shadow: 0 2px 1px 0 rgba(46, 47, 66, 0.08), 0 1px 1px 0 rgba(46, 47, 66, 0.16), 0 1px 6px 0 rgba(46, 47, 66, 0.08);
     border-radius: 0 0 4px 4px;
-    padding-bottom: 32px;
+   
 }
 
 .our-team-img {
@@ -263,8 +272,6 @@ position: absolute;
     padding-top: 120px;
     padding-bottom: 120px;
 }
-
-
 
 .our-portfolio-title {
   
@@ -283,7 +290,7 @@ position: absolute;
     justify-content: space-between;
     flex-wrap: wrap;
     row-gap: 48px;
-    
+    column-gap: 24px;
 }
 
 .our-portfolio-item {
@@ -291,9 +298,15 @@ position: absolute;
     width: calc((100% - (24px * 2)) / 3);
 }
 
-
 .portfolio-item-image {
     margin-bottom: 32px;
+}
+
+.our-team-text-wrapper {
+padding: 32px 16px;
+border: 1px solid #e7e9fc;
+border-top: none;
+
 }
 
 .portfolio-item-name {
@@ -303,8 +316,6 @@ position: absolute;
         letter-spacing: 0.02em;
         color: #2e2f42;
         margin-bottom: 8px;
-        margin-left: 16px;
-    
 }
 
 .portfolio-item-service-dscr {
@@ -313,7 +324,7 @@ position: absolute;
         line-height: 1.5;
         letter-spacing: 0.02em;
         color: #434455;
-        margin-left: 16px;
+       
 }
 
  /*Footer*/
@@ -333,7 +344,7 @@ background-color: #2e2f42;
         text-transform: uppercase;
         color: #4d5ae5;
         margin-bottom: 16px;
-        
+        display: inline-block;
 
 }
 
